@@ -34,5 +34,36 @@ This is another easy way to get LingView set up. You'll install the website loca
 - Hard to share with other users
 - Much more complex for individual users to set up than accessing a normal web page
 
-**Is a local installation right for me?**
+**Is a local installation right for me?** If you and a relatively small number of community members are the only ones who need access to your project, then this approach may be the right one for you. Additionally, if some of your annotation files cannot be made accessible to the general public, this may be your best option. But if you want your language data to be easily accessible to anyone around the world without the need for them to contact you first, then you may want to consider one of the other options. To get started with installing LingView on you local computer, [click here](insert_link).
 
+## 3. Installed on a (cloud) server
+
+This is the most flexible way to set up LingView. It removes some of the drawbacks of using GitHub pages, while also gaining some of the upsides of a local installation. However, it is generally not free, and requires a good bit of technical know-how.
+
+**Pros**
+- Extremely customizable
+- No file size limitations
+- Data privacy is possible
+
+**Cons**
+- Complicated to set up
+- More complicated to keep running
+- Most of the benefits are only possible by customizing the project yourself
+- Not free
+
+**Is a server approach right for me?** If a $5-30 monthly operating cost fits your project, and your willing to get your hands dirty with the command line, this may be a great option for you. Although this approach is the most complex in some ways, you do not have to tailor your project around the limitations of some of the other approaches listed here. If you want to hide certain pages, or even the whole website behind a password, for example, this can be done without too much work. If your project's needs are likely to stretch beyond the limits of what LingView is currently set up to do, this is probably the approach you should choose. To get started, [click here](insert_link).
+
+## 4. Use different cloud provider than GitHub Pages (AWS)
+
+This approach is a good choice if GitHub Pages seems like a good fit, but some of the limitations (like file sizes) are too constraining. Using a full-featured cloud provider like AWS or Google Cloud will allow you to expand your infrastructure to meet your project's needs. This approach is still fairly simple to set up, and is probably the most well-rounded option.
+
+**Pros**
+- Minimal to moderate technical experience needed
+- No hard limitations on your project's infrastructure
+- Data security is possible,though more complex
+
+**Cons**
+- More complex than GitHub Pages
+- Not Free (Probably $20-30 per month)
+
+**Is AWS right for me?** If you want to be able to host your media files on your website, and not somewhere like YouTube, but you don't want to set up an entire server,this may be the right approach for you! 
