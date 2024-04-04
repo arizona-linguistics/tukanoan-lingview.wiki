@@ -1,6 +1,6 @@
 ## Creating a GitHub account
 
-The first step in using LingView is creating a GitHub account if you don't already have one (if you do have one, skip to here). You'll need to go to [https://github.com/signup](https://github.com/signup), and follow the steps to create your account. Once you sign into your account, you should see a page like this one:
+The first step in using LingView is creating a GitHub account if you don't already have one (if you do have one, skip to [here](#Forking-the-repository)). You'll need to go to [https://github.com/signup](https://github.com/signup), and follow the steps to create your account. Once you sign into your account, you should see a page like this one:
 
 ![20240404_05h41m53s_grim](https://github.com/arizona-linguistics/tukanoan-lingview/assets/80544396/0bcf7419-3d33-4ae3-b5d1-d29225749058)
 
