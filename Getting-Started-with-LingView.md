@@ -18,7 +18,7 @@ This is the quickest and simplest way to get started with LingView. You could co
 
 **Is GitHub Pages right for me?** If you want to get your project up and running quickly with minimal setup, this may be the approach for you! If you have a lot of multimedia files, like audio and video files, you may want to consider one of the other solutions below. Additionally, if data privacy is important to your language community, then this is probably not the right approach for you. GitHub offers very few options for keeping private resources restricted to those with access. If neither of these are issues, than strongly consider this approach! For most projects, this is the best choice. 
 
-To get started with GitHub Pages, [click here](inset_link).
+To get started with GitHub Pages, [click here](https://github.com/arizona-linguistics/tukanoan-lingview/wiki/GitHub-Pages).
 
 ## 2. Installed on your local computer
 
